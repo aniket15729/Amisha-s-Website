@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Amisha ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating hearts animation */
+        .heart {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 182, 193, 0.7);
+            transform: rotate(45deg);
+            animation: float 6s infinite ease-in-out;
+            z-index: 1;
+        }
+
+        .heart:before,
+        .heart:after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 182, 193, 0.7);
+            border-radius: 50%;
+        }
+
+        .heart:before {
+            top: -10px;
+            left: 0;
+        }
+
+        .heart:after {
+            left: 10px;
+            top: 0;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(100vh) rotate(45deg) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(45deg) scale(1);
+            }
+        }
+
+        /* Cute cartoon characters */
+        .cartoon-couple {
+            text-align: center;
+            margin: 30px 0;
+            animation: bounceIn 1.5s ease-out;
+        }
+
+        .cartoon-char {
+            display: inline-block;
+            font-size: 120px;
+            animation: float-gentle 3s ease-in-out infinite;
+            margin: 0 20px;
+        }
+
+        .cartoon-char:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .cartoon-char:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes float-gentle {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .love-birds {
+            font-size: 60px;
+            text-align: center;
+            animation: fly-around 5s ease-in-out infinite;
+        }
+
+        @keyframes fly-around {
+            0%, 100% {
+                transform: translateX(-20px) rotate(-5deg);
+            }
+            50% {
+                transform: translateX(20px) rotate(5deg);
+            }
+        }
+
+        /* Animated rainbow */
+        .rainbow {
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(90deg, 
+                #ff0000 0%, #ff7f00 16%, #ffff00 32%, 
+                #00ff00 48%, #0000ff 64%, #4b0082 80%, #9400d3 100%);
+            border-radius: 0 0 50% 50%;
+            opacity: 0.3;
+            animation: rainbow-glow 3s ease-in-out infinite;
+            margin: 20px 0;
+        }
+
+        @keyframes rainbow-glow {
+            0%, 100% {
+                opacity: 0.3;
+            }
+            50% {
+                opacity: 0.6;
+            }
+        }
+
+        /* Dancing emoji */
+        .dancing-emoji {
+            font-size: 80px;
+            display: inline-block;
+            animation: dance 1s ease-in-out infinite;
+        }
+
+        @keyframes dance {
+            0%, 100% {
+                transform: rotate(-10deg) scale(1);
+            }
+            25% {
+                transform: rotate(10deg) scale(1.1);
+            }
+            75% {
+                transform: rotate(-10deg) scale(0.9);
+            }
+        }
+
+        /* Cute clouds */
+        .cloud {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 100px;
+            width: 120px;
+            height: 50px;
+            position: fixed;
+            animation: drift 20s linear infinite;
+            z-index: 1;
+        }
+
+        .cloud:before {
+            content: "";
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            position: absolute;
+            top: -30px;
+            left: 20px;
+        }
+
+        .cloud:after {
+            content: "";
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            position: absolute;
+            top: -40px;
+            right: 20px;
+        }
+
+        @keyframes drift {
+            0% {
+                left: -150px;
+            }
+            100% {
+                left: 110%;
+            }
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 3.5em;
+            color: #fff;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            color: #ffe6f0;
+            font-style: italic;
+            animation: fadeIn 2s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            animation: slideInUp 1s ease-out;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card h2 {
+            color: #764ba2;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .card p {
+            color: #333;
+            font-size: 1.2em;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .counter {
+            text-align: center;
+            font-size: 3em;
+            color: #667eea;
+            font-weight: bold;
+            margin: 20px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .memory-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            animation: bounceIn 1s ease-out;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .memory-box:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .memory-box h3 {
+            color: #764ba2;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .memory-box p {
+            color: #555;
+            font-size: 1em;
+        }
+
+        .love-message {
+            text-align: center;
+            font-size: 1.4em;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            backdrop-filter: blur(10px);
+            animation: fadeIn 3s ease-out;
+            font-style: italic;
+        }
+
+        .sparkle {
+            display: inline-block;
+            animation: sparkle 1.5s infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: scale(1.2);
+            }
+        }
+
+        button {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            animation: fadeIn 2s ease-out;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .hidden-message {
+            display: none;
+            animation: slideInUp 0.5s ease-out;
+        }
+
+        .stars {
+            color: #ffd700;
+            font-size: 2em;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* Cute animals */
+        .animal-parade {
+            text-align: center;
+            font-size: 60px;
+            margin: 30px 0;
+        }
+
+        .animal {
+            display: inline-block;
+            margin: 0 10px;
+            animation: hop 2s ease-in-out infinite;
+        }
+
+        .animal:nth-child(1) { animation-delay: 0s; }
+        .animal:nth-child(2) { animation-delay: 0.2s; }
+        .animal:nth-child(3) { animation-delay: 0.4s; }
+        .animal:nth-child(4) { animation-delay: 0.6s; }
+        .animal:nth-child(5) { animation-delay: 0.8s; }
+
+        @keyframes hop {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* Spinning stars */
+        .spinning-star {
+            font-size: 40px;
+            display: inline-block;
+            animation: spin 3s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Bouncing balloon */
+        .balloon {
+            font-size: 80px;
+            display: inline-block;
+            animation: balloon-float 4s ease-in-out infinite;
+        }
+
+        @keyframes balloon-float {
+            0%, 100% {
+                transform: translateY(0) rotate(-5deg);
+            }
+            50% {
+                transform: translateY(-30px) rotate(5deg);
+            }
+        }
+
+        .confetti {
+            position: fixed;
+            font-size: 30px;
+            animation: confetti-fall 5s linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts -->
+    <script>
+        for (let i = 0; i < 15; i++) {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 6 + 's';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            document.body.appendChild(heart);
+        }
+
+        // Add clouds
+        for (let i = 0; i < 3; i++) {
+            const cloud = document.createElement('div');
+            cloud.className = 'cloud';
+            cloud.style.top = (Math.random() * 30 + 10) + '%';
+            cloud.style.animationDelay = (i * 7) + 's';
+            cloud.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            document.body.appendChild(cloud);
+        }
+
+        // Add confetti
+        const confettiEmojis = ['🎉', '🎊', '✨', '💫', '⭐', '🌟'];
+        for (let i = 0; i < 10; i++) {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.textContent = confettiEmojis[Math.floor(Math.random() * confettiEmojis.length)];
+            confetti.style.left = Math.random() * 100 + '%';
+            confetti.style.animationDelay = Math.random() * 5 + 's';
+            confetti.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            document.body.appendChild(confetti);
+        }
+    </script>
+
+    <div class="container">
+        <div class="header">
+            <h1><span class="sparkle">❤️</span> Amisha <span class="sparkle">❤️</span></h1>
+            <p class="subtitle">My Forever Love</p>
+        </div>
+
+        <!-- Cute cartoon couple -->
+        <div class="cartoon-couple">
+            <span class="cartoon-char">👨</span>
+            <span class="dancing-emoji">💕</span>
+            <span class="cartoon-char">👩</span>
+        </div>
+
+        <div class="love-birds">🐦💗🐦</div>
+
+        <div class="card">
+            <div class="balloon">🎈</div>
+            <h2>Our Journey Together</h2>
+            <div class="counter" id="days-counter">2920 Days</div>
+            <p>We've been together for almost <strong>8 beautiful years</strong>, and every single day with you has been a blessing. You make my world brighter, my heart fuller, and my life complete.</p>
+            <div style="margin-top: 20px;">
+                <span class="spinning-star">⭐</span>
+                <span class="spinning-star" style="animation-delay: 0.5s;">⭐</span>
+                <span class="spinning-star" style="animation-delay: 1s;">⭐</span>
+            </div>
+        </div>
+
+        <!-- Animal parade -->
+        <div class="animal-parade">
+            <span class="animal">🐰</span>
+            <span class="animal">🐻</span>
+            <span class="animal">🐼</span>
+            <span class="animal">🐨</span>
+            <span class="animal">🦊</span>
+        </div>
+
+        <div class="rainbow"></div>
+
+        <div class="card">
+            <h2>What Makes Us Special</h2>
+            <div class="memory-grid">
+                <div class="memory-box" style="animation-delay: 0.1s">
+                    <h3>∞</h3>
+                    <p>Infinite Love</p>
+                </div>
+                <div class="memory-box" style="animation-delay: 0.2s">
+                    <h3>2920+</h3>
+                    <p>Days Together</p>
+                </div>
+                <div class="memory-box" style="animation-delay: 0.3s">
+                    <h3>💑</h3>
+                    <p>Perfect Match</p>
+                </div>
+                <div class="memory-box" style="animation-delay: 0.4s">
+                    <h3>🌟</h3>
+                    <p>You're My Star</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- More cute cartoons -->
+        <div style="text-align: center; font-size: 80px; margin: 30px 0;">
+            <span style="display: inline-block; animation: float-gentle 2s ease-in-out infinite;">🦋</span>
+            <span style="display: inline-block; animation: float-gentle 2s ease-in-out infinite; animation-delay: 0.5s;">🌸</span>
+            <span style="display: inline-block; animation: float-gentle 2s ease-in-out infinite; animation-delay: 1s;">🦋</span>
+        </div>
+
+        <div class="love-message">
+            <div class="stars">✨ ⭐ ✨ ⭐ ✨</div>
+            <p>"Mumuli, you are the sunshine in my morning, the stars in my night, and the love that fills every moment of my life. These 8 years have been the most amazing adventure, and I can't wait for all the years to come with you."</p>
+            <div class="stars">✨ ⭐ ✨ ⭐ ✨</div>
+        </div>
+
+        <!-- Cute penguins -->
+        <div style="text-align: center; font-size: 100px; margin: 20px 0;">
+            <span style="display: inline-block; animation: hop 1.5s ease-in-out infinite;">🐧</span>
+            <span style="font-size: 60px; display: inline-block; animation: pulse 1s ease-in-out infinite;">❤️</span>
+            <span style="display: inline-block; animation: hop 1.5s ease-in-out infinite; animation-delay: 0.3s;">🐧</span>
+        </div>
+
+        <button onclick="revealMessage()">Click for a Special Message 💕</button>
+
+        <div class="card hidden-message" id="secret-message">
+            <div style="font-size: 80px; margin-bottom: 20px;">
+                <span class="dancing-emoji">🎁</span>
+            </div>
+            <h2>Just for You 💖</h2>
+            <p style="font-size: 1.3em; line-height: 2;">
+                Every moment spent with you is a treasure.<br>
+                Every smile you give me lights up my world.<br>
+                Every day I fall in love with you all over again.<br>
+                <strong style="color: #f5576c; font-size: 1.3em;">I love you more than words can say, Munu!</strong>
+            </p>
+            <div class="stars">💖 💝 💗 💕 💓 💖</div>
+            <div style="margin-top: 30px; font-size: 60px;">
+                <span class="animal">🐶</span>
+                <span class="animal">🐱</span>
+                <span class="animal">🐹</span>
+            </div>
+        </div>
+
+        <!-- Final cute scene -->
+        <div style="text-align: center; margin: 40px 0; font-size: 70px;">
+            <div>🌙</div>
+            <div style="margin: 20px 0;">
+                <span style="display: inline-block; animation: float-gentle 3s ease-in-out infinite;">🏰</span>
+            </div>
+            <div>
+                <span style="animation: float-gentle 2s ease-in-out infinite;">🌳</span>
+                <span style="margin: 0 20px; animation: hop 2s ease-in-out infinite;">👫</span>
+                <span style="animation: float-gentle 2s ease-in-out infinite; animation-delay: 1s;">🌳</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Animate counter
+        function animateCounter() {
+            const startDate = new Date('2017-01-07'); // Adjust this to your actual start date
+            const today = new Date();
+            const days = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+            
+            const counter = document.getElementById('days-counter');
+            let current = 0;
+            const increment = days / 50;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= days) {
+                    current = days;
+                    clearInterval(timer);
+                }
+                counter.textContent = Math.floor(current) + ' Days';
+            }, 30);
+        }
+
+        function revealMessage() {
+            const message = document.getElementById('secret-message');
+            message.style.display = 'block';
+            message.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // Start counter animation on load
+        window.addEventListener('load', animateCounter);
+    </script>
+</body>
+</html>
